@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VietStat Atlas — Viet Nam in Numbers</title>
+<meta name="description" content="VietStat Atlas: population, economy, labour, prices and trade statistics for Viet Nam, with sources and years for every figure.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/overview" id="brand-home">
+      <span class="brand-mark" aria-hidden="true">VS</span>
+      <span>
+        <span class="brand-name">VietStat Atlas</span><br>
+        <span class="brand-sub">Viet Nam in numbers — independent statistics guide</span>
+      </span>
+    </a>
+    <div class="top-search" role="search">
+      <label class="hidden" for="top-q">Search indicators</label>
+      <input id="top-q" type="search" placeholder="Search an indicator, e.g. inflation" autocomplete="off">
+      <button type="button" id="top-go">Search</button>
+    </div>
+  </div>
+</header>
+<nav class="mainnav" aria-label="Sections">
+  <div class="mainnav-inner" id="mainnav">
+    <a href="#/overview" data-route="overview">Overview</a>
+    <a href="#/population" data-route="population">Population</a>
+    <a href="#/economy" data-route="economy">Economy</a>
+    <a href="#/labour" data-route="labour">Labour</a>
+    <a href="#/prices" data-route="prices">Prices</a>
+    <a href="#/trade" data-route="trade">Trade &amp; FDI</a>
+    <a href="#/regions" data-route="regions">Regions &amp; Cities</a>
+    <a href="#/explorer" data-route="explorer">Indicator Explorer</a>
+    <a href="#/sources" data-route="sources">Sources &amp; Notes</a>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+  <!-- OVERVIEW -->
+  <section class="page" id="page-overview" aria-label="Overview">
+    <div class="hero">
+      <h1>Viet Nam in numbers</h1>
+      <p>One country, eight headline figures, and the charts behind them. Every number on this site names its source and its year, so you can check it — and use it.</p>
+      <p class="updated">Latest figures: 2025 full year · Updated 28 November 2026 · Sources: GSO / National Statistics Office, World Bank, United Nations, Viet Nam Customs</p>
+      <div class="cta-row">
+        <a class="btn btn-light" href="#/economy">Explore the economy</a>
+        <a class="btn btn-ghost" href="#/explorer">Browse all 24 indicators</a>
+      </div>
+    </div>
+    <div class="kpis" id="headline-kpis"></div>
+    <div class="grid-2">
+      <div class="panel">
+        <div class="panel-head"><div><h3>GDP growth, 2016–2025</h3><p>Real GDP growth, % per year. GSO.</p></div></div>
+        <canvas class="chart" id="chart-gdp-mini" role="img" aria-label="Bar chart of real GDP growth 2016 to 2025, ranging from 2.58 percent in 2021 to 8.02 percent in 2022 and 2025"></canvas>
+        <p class="source-note">2025 growth of 8.02% was the joint-fastest of the decade, matching 2022. The pandemic years 2020–2021 were the slowest.</p>
+        <a href="#/economy">See the full economy section →</a>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><div><h3>Trade at a glance</h3><p>Goods trade, US$ billion. Viet Nam Customs; GSO.</p></div></div>
+        <canvas class="chart" id="chart-trade-mini" role="img" aria-label="Grouped bar chart of exports and imports 2020 to 2025"></canvas>
+        <p class="source-note">Total trade passed $930bn in 2025 — a record. Exports $475.0bn, imports $455.0bn, surplus $20.0bn.</p>
+        <a href="#/trade">See trade partners and FDI →</a>
+      </div>
+    </div>
+    <div class="grid-3">
+      <div class="panel"><h3>People</h3><p>102.3m people in 2025, median age 33.4 years, life expectancy 74.7 years. About 38.6% live in cities.</p><a href="#/population">Population &amp; age →</a></div>
+      <div class="panel"><h3>Work</h3><p>Labour force 57.0m; unemployment 1.5% on the ILO measure, 2.22% on the GSO working-age measure.</p><a href="#/labour">Labour market →</a></div>
+      <div class="panel"><h3>Prices</h3><p>Average CPI inflation 3.31% in 2025, inside the National Assembly's target band. Housing and education rose fastest.</p><a href="#/prices">Prices &amp; CPI →</a></div>
+    </div>
+    <div class="callout"><strong>How to read this site.</strong> Headline figures are the latest full-year values. Charts let you switch the years or the measure shown. The <a href="#/explorer">Indicator Explorer</a> lists every figure with its year, unit and source, and the <a href="#/sources">Sources &amp; Notes</a> page explains where two official series disagree.</div>
+  </section>
+
+  <!-- POPULATION -->
+  <section class="page" id="page-population" aria-label="Population">
+    <h2>Population</h2>
+    <p class="section-lede">Viet Nam is the world's 16th most populous country, with a young but ageing population: a median age of 33.4 years and a fertility rate below replacement at 1.88 births per woman.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="k-label">Population, 2025</div><div class="k-value">102.3m</div><div class="k-note">GSO average population</div></div>
+      <div class="kpi"><div class="k-label">Median age</div><div class="k-value">33.4 yrs</div><div class="k-note">UN World Population Prospects 2024</div></div>
+      <div class="kpi"><div class="k-label">Life expectancy</div><div class="k-value">74.7 yrs</div><div class="k-note">2024 · women 79.4, men 70.1</div></div>
+      <div class="kpi"><div class="k-label">Urban share</div><div class="k-value">38.6%</div><div class="k-note">2025 · GSO; UN estimate 41.4%</div></div>
+    </div>
+    <div class="panel">
+      <div class="panel-head">
+        <div><h3>Population, 2016–2025</h3><p>Mid-year population, millions. UN World Population Prospects 2024.</p></div>
+        <div class="toggle" role="group" aria-label="Population series">
+          <button type="button" data-pop="total" aria-pressed="true">Total</button>
+          <button type="button" data-pop="urban" aria-pressed="false">Urban</button>
+          <button type="button" data-pop="rural" aria-pressed="false">Rural</button>
+        </div>
+      </div>
+      <canvas class="chart" id="chart-population" role="img" aria-label="Line chart of population 2016 to 2025"></canvas>
+      <p class="source-note" id="pop-note">Total population grew from 93.6m in 2016 to 101.6m in 2025 (mid-year). The GSO average for 2025 is 102.3m — see Sources &amp; Notes for why the two differ.</p>
+    </div>
+    <div class="grid-2">
+      <div class="panel">
+        <h3>Age structure</h3>
+        <p class="section-lede">Share of population by age group, 2024 estimate.</p>
+        <div id="age-pyramid"></div>
+        <p class="source-note">Source: CIA World Factbook 2025 / GSO. The 15–64 working-age group is 68.5% of the population — the "golden" demographic window — but the 65+ share is rising fast.</p>
+      </div>
+      <div class="panel">
+        <h3>Population facts</h3>
+        <ul class="fact-list" id="pop-facts"></ul>
+        <p class="source-note">Intercensal survey, 1 April 2024: 101,112,656 people counted. Next full census: 2029.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ECONOMY -->
+  <section class="page" id="page-economy" aria-label="Economy">
+    <h2>Economy</h2>
+    <p class="section-lede">Viet Nam grew 8.02% in real terms in 2025, with nominal GDP of about $514bn — roughly $5,026 per person — and is now classified by the World Bank as upper-middle-income.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="k-label">Real GDP growth</div><div class="k-value">8.02%</div><div class="k-note">2025 · GSO</div><div class="k-delta">▲ fastest since 2022</div></div>
+      <div class="kpi"><div class="k-label">GDP, nominal</div><div class="k-value">$514bn</div><div class="k-note">2025 · ≈ ₫12,850 trillion</div></div>
+      <div class="kpi"><div class="k-label">GDP per capita</div><div class="k-value">$5,026</div><div class="k-note">2025 · World Bank WDI</div></div>
+      <div class="kpi"><div class="k-label">GDP, PPP</div><div class="k-value">$1.84tn</div><div class="k-note">2025 · international $</div></div>
+    </div>
+    <div class="panel">
+      <div class="panel-head">
+        <div><h3 id="gdp-chart-title">Real GDP growth by year</h3><p id="gdp-chart-sub">% per year, 2016–2025. GSO.</p></div>
+        <div class="toggle" role="group" aria-label="GDP measure">
+          <button type="button" data-gdp="growth" aria-pressed="true">Growth %</button>
+          <button type="button" data-gdp="nominal" aria-pressed="false">GDP $bn</button>
+        </div>
+      </div>
+      <canvas class="chart" id="chart-gdp" role="img" aria-label="Chart of GDP 2016 to 2025"></canvas>
+      <div class="toggle" role="group" aria-label="Year range" id="gdp-range">
+        <button type="button" data-range="all" aria-pressed="true">2016–2025</button>
+        <button type="button" data-range="recent" aria-pressed="false">2021–2025</button>
+        <button type="button" data-range="early" aria-pressed="false">2016–2020</button>
+      </div>
+      <p class="source-note">Growth averaged about 6.4% a year across 2016–2025 despite the pandemic dip. Q4 2025 alone grew 8.46% year on year.</p>
+    </div>
+    <div class="grid-2">
+      <div class="panel">
+        <h3>What the economy makes</h3>
+        <p class="section-lede">Share of GDP by sector, 2025 (approximate).</p>
+        <canvas class="chart short" id="chart-sectors" role="img" aria-label="Donut chart of GDP by sector"></canvas>
+        <div class="legend" id="sector-legend"></div>
+        <p class="source-note">Services are just over half of GDP; industry and construction just under two-fifths. Agriculture is about an eighth of GDP but about a quarter of jobs.</p>
+      </div>
+      <div class="panel">
+        <h3>Year by year</h3>
+        <div class="table-scroll"><table class="data" id="gdp-table">
+          <thead><tr><th>Year</th><th class="num">Real growth</th><th class="num">GDP ($bn)</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+        <p class="source-note">Nominal GDP: GSO / World Bank WDI, current US$. 2025: $514.7bn (World Bank).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LABOUR -->
+  <section class="page" id="page-labour" aria-label="Labour">
+    <h2>Labour</h2>
+    <p class="section-lede">A 57-million-strong labour force with very low measured unemployment — but most jobs are informal, and average pay is still modest.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="k-label">Labour force</div><div class="k-value">57.0m</div><div class="k-note">2025 · GSO</div></div>
+      <div class="kpi"><div class="k-label">Participation rate</div><div class="k-value">68.2%</div><div class="k-note">Q2 2025 · GSO</div></div>
+      <div class="kpi"><div class="k-label">Unemployment (ILO)</div><div class="k-value">1.5%</div><div class="k-note">2025 · World Bank WDI</div></div>
+      <div class="kpi"><div class="k-label">Avg. monthly wage</div><div class="k-value">₫7.6m</div><div class="k-note">≈ $300 · Q1 2024 · GSO</div></div>
+    </div>
+    <div class="panel">
+      <h3>Labour market in detail</h3>
+      <div class="table-scroll"><table class="data" id="labour-table">
+        <thead><tr><th>Indicator</th><th class="num">Value</th><th>Year</th><th>Source</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+      <p class="source-note">Two unemployment rates are shown because they count different groups: the GSO working-age rate (2.22% in 2025) and the ILO-modelled rate (1.5%). See Sources &amp; Notes.</p>
+    </div>
+    <div class="callout"><strong>What to watch.</strong> Youth unemployment (15–24) was 6.9% in 2019 — far above the headline rate — and informal work still covers about two-thirds of workers. Headline unemployment alone understates slack in the labour market.</div>
+  </section>
+
+  <!-- PRICES -->
+  <section class="page" id="page-prices" aria-label="Prices">
+    <h2>Prices</h2>
+    <p class="section-lede">Consumer prices rose 3.31% on average in 2025 — the fourth year in a row inside the 4–4.5% target range. Housing and education rose fastest; transport was subdued.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="k-label">CPI inflation, 2025</div><div class="k-value">3.31%</div><div class="k-note">Average · GSO</div></div>
+      <div class="kpi"><div class="k-label">CPI inflation, 2024</div><div class="k-value">3.63%</div><div class="k-note">Average · GSO</div></div>
+      <div class="kpi"><div class="k-label">Fastest-rising group</div><div class="k-value">Education</div><div class="k-note">+5.9% in 2025</div></div>
+      <div class="kpi"><div class="k-label">Core CPI</div><div class="k-value">~3.7%</div><div class="k-note">Feb 2026 reading, y/y</div></div>
+    </div>
+    <div class="panel">
+      <div class="panel-head">
+        <div><h3 id="cpi-title">Average CPI inflation by year</h3><p>% per year, 2016–2025. GSO.</p></div>
+        <div class="toggle" role="group" aria-label="CPI range">
+          <button type="button" data-cpi="all" aria-pressed="true">2016–2025</button>
+          <button type="button" data-cpi="recent" aria-pressed="false">2021–2025</button>
+        </div>
+      </div>
+      <canvas class="chart" id="chart-cpi" role="img" aria-label="Line chart of CPI inflation 2016 to 2025"></canvas>
+    </div>
+    <div class="panel">
+      <h3>Which prices rose most in 2025?</h3>
+      <p class="section-lede">CPI groups, annual change, with each group's weight in the basket.</p>
+      <canvas class="chart tall" id="chart-cpi-groups" role="img" aria-label="Horizontal bar chart of CPI group price changes in 2025"></canvas>
+      <p class="source-note">Source: GSO CPI release, 2025. Group changes are rounded; the overall average CPI rise was 3.31%.</p>
+    </div>
+  </section>
+
+  <!-- TRADE -->
+  <section class="page" id="page-trade" aria-label="Trade and FDI">
+    <h2>Trade &amp; FDI</h2>
+    <p class="section-lede">Viet Nam is one of the world's most open economies: total goods trade of $930bn in 2025 — about 1.8 times GDP — with a $20bn surplus.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="k-label">Total trade</div><div class="k-value">$930bn</div><div class="k-note">2025 · +18.2% · record</div></div>
+      <div class="kpi"><div class="k-label">Exports</div><div class="k-value">$475bn</div><div class="k-note">2025 · +17.0%</div></div>
+      <div class="kpi"><div class="k-label">Imports</div><div class="k-value">$455bn</div><div class="k-note">2025 · +19.4%</div></div>
+      <div class="kpi"><div class="k-label">FDI disbursed</div><div class="k-value">$27.6bn</div><div class="k-note">2025 · highest in 5 years</div></div>
+    </div>
+    <div class="panel">
+      <div class="panel-head">
+        <div><h3>Exports vs imports, 2020–2025</h3><p>Goods trade, US$ billion. Viet Nam Customs; GSO.</p></div>
+        <div class="toggle" role="group" aria-label="Trade view">
+          <button type="button" data-trade="both" aria-pressed="true">Exports &amp; imports</button>
+          <button type="button" data-trade="balance" aria-pressed="false">Balance only</button>
+        </div>
+      </div>
+      <canvas class="chart" id="chart-trade" role="img" aria-label="Chart of exports, imports and trade balance 2020 to 2025"></canvas>
+      <p class="source-note">The surplus narrowed in 2025 as imports (+19.4%) grew faster than exports (+17.0%), driven by machinery and production inputs.</p>
+    </div>
+    <div class="grid-2">
+      <div class="panel">
+        <h3>Main trading partners, 2025</h3>
+        <div class="table-scroll"><table class="data" id="partner-table">
+          <thead><tr><th>Partner</th><th class="num">Exports $bn</th><th class="num">Imports $bn</th><th>Balance</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+        <p class="source-note">The US is the largest export market ($153.2bn); China the largest import source ($186.0bn). Source: Viet Nam Customs / GSO.</p>
+      </div>
+      <div class="panel">
+        <h3>Where FDI came from, 2025</h3>
+        <p class="section-lede">Registered FDI by investor, US$ billion. Total registered: $38.4bn (+0.5%).</p>
+        <canvas class="chart short" id="chart-fdi" role="img" aria-label="Horizontal bar chart of registered FDI by investor in 2025"></canvas>
+        <p class="source-note">Singapore was the largest source of newly licensed capital, followed by China, Hong Kong, Japan and Sweden. Source: Foreign Investment Agency.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGIONS -->
+  <section class="page" id="page-regions" aria-label="Regions and cities">
+    <h2>Regions &amp; Cities</h2>
+    <p class="section-lede">Two deltas hold two-fifths of the country: the Red River Delta around Ha Noi and the Mekong Delta in the south. The Southeast, around Ho Chi Minh City, is the densest economic region.</p>
+    <div class="panel">
+      <div class="panel-head"><div><h3>Six statistical regions</h3><p>Approximate population, 2024 (GSO). Sort the table to compare.</p></div></div>
+      <div class="table-scroll"><table class="data" id="region-table">
+        <thead><tr><th><button type="button" data-sort="name">Region ↕</button></th><th class="num"><button type="button" data-sort="pop">Population (m) ↕</button></th><th class="num"><button type="button" data-sort="density">Density /km² ↕</button></th><th>Note</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+      <p class="source-note">Since the 2025 administrative reform Viet Nam has 34 provinces and cities, down from 63; the six statistical regions are unchanged.</p>
+    </div>
+    <div class="panel">
+      <h3>Largest cities</h3>
+      <p class="section-lede">Municipal population, millions, 2024–2025 (Worldometer / UN urban agglomerations).</p>
+      <canvas class="chart" id="chart-cities" role="img" aria-label="Horizontal bar chart of largest cities by population"></canvas>
+      <p class="source-note">Municipal figures understate the wider metropolitan areas — the Ho Chi Minh City metro area is about 14m people. See Sources &amp; Notes.</p>
+    </div>
+  </section>
+
+  <!-- EXPLORER -->
+  <section class="page" id="page-explorer" aria-label="Indicator explorer">
+    <h2>Indicator Explorer</h2>
+    <p class="section-lede">Every headline figure on this site in one table — searchable, sortable, and downloadable. Each row names its value, year, unit and source.</p>
+    <div class="toolbar">
+      <label class="hidden" for="ex-q">Filter indicators</label>
+      <input id="ex-q" type="search" placeholder="Filter indicators… e.g. GDP, population, trade">
+      <label class="hidden" for="ex-source">Filter by source</label>
+      <select id="ex-source"><option value="">All sources</option></select>
+      <button class="btn btn-teal" type="button" id="ex-csv">Download CSV</button>
+    </div>
+    <p class="result-count" id="ex-count"></p>
+    <div class="panel">
+      <div class="table-scroll"><table class="data" id="ex-table">
+        <thead><tr><th><button type="button" data-exsort="name">Indicator ↕</button></th><th class="num">Value</th><th class="num"><button type="button" data-exsort="year">Year ↕</button></th><th>Unit</th><th>Source</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <!-- SOURCES -->
+  <section class="page" id="page-sources" aria-label="Sources and notes">
+    <h2>Sources &amp; Notes</h2>
+    <p class="section-lede">Where every number comes from, and the honest caveats — including where official series disagree.</p>
+    <div class="panel">
+      <h3>Primary sources</h3>
+      <ul class="fact-list" id="source-list"></ul>
+    </div>
+    <div class="panel">
+      <h3>Notes and caveats</h3>
+      <ol id="note-list"></ol>
+    </div>
+    <div class="panel">
+      <h3>About this site</h3>
+      <p>VietStat Atlas is an independent guide built for readers, not an official publication. It is not affiliated with the General Statistics Office of Viet Nam, the World Bank, the United Nations or Viet Nam Customs. Figures are reproduced as published; they are revised by their publishers from time to time, so check the primary source before citing a figure in formal work. This site works fully offline: it loads no file from any other server.</p>
+      <p class="source-note">Compiled 28 November 2026. Country: Viet Nam (Socialist Republic of Viet Nam) · Capital: Ha Noi · Currency: Vietnamese dong (₫) · Land area: 331,212 km².</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <h3>VietStat Atlas</h3>
+    <p>Viet Nam in numbers — population, economy, labour, prices, trade and regions, with a source and a year for every figure. Data: GSO / National Statistics Office, World Bank WDI, UN World Population Prospects 2024, Viet Nam Customs, Foreign Investment Agency. Compiled 28 November 2026. An independent guide; not an official publication.</p>
+    <p><a href="#/sources">Sources &amp; notes</a> · <a href="#/explorer">Indicator Explorer</a> · <a href="#/overview">Back to overview</a></p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
